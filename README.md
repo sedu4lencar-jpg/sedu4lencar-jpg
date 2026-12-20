@@ -2,9 +2,7 @@
 
 Desenvolvedor de software com foco em aplicações SaaS, automação de processos, integrações via APIs REST, soluções para o agronegócio com IA e dashboards quantitativos.
 
-**Formação:** Acadêmico de Análise e Desenvolvimento de Sistemas (ADS)
-
-· [LinkedIn](https://www.linkedin.com/in/silvio-de-alencar-2684653b5) · [E-mail](mailto:sedu4lencar@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/silvio-de-alencar-2684653b5) · [E-mail](mailto:sedu4lencar@gmail.com)
 
 ## Áreas de atuação
 
@@ -45,4 +43,3 @@ Desenvolvedor de software com foco em aplicações SaaS, automação de processo
 
 - **E-mail:** [sedu4lencar@gmail.com](mailto:sedu4lencar@gmail.com)
 - **LinkedIn:** [silvio-de-alencar-2684653b5](https://www.linkedin.com/in/silvio-de-alencar-2684653b5)
-- **Portfólio:** [Alenc.dev](https://alenc.dev)
